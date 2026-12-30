@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-roots-workspace-scope"
+version = "0.1.0"
+description = "Validates MCP roots/list and notifications/roots/list_changed boundaries, normalizes file:// URIs, blocks UNC/traversal/secret escapes, and computes least-privilege workspace masks"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+mcp-roots-workspace-scope = "mcp_roots_workspace_scope.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mcp_roots_workspace_scope*"]
